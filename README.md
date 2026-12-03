@@ -2,7 +2,11 @@
 
 <small>Named after [Elmer the Patchwork Elephant](https://en.wikipedia.org/wiki/Elmer_the_Patchwork_Elephant).</small>
 
-Elmer is a custom theme for Mastodon 4.6+ that leverages the [Mastodon design system](https://docs.joinmastodon.org/dev/frontend/design-tokens/) to easily achieve a colorful look based on only one or two base accent colors.
+Elmer is a custom theme for Mastodon 4.x+ that leverages the [Mastodon design system](https://docs.joinmastodon.org/dev/frontend/design-tokens/) to easily achieve a colorful look based on only one or two base accent colors.
+
+## Disclaimer
+
+[Mastodon 5.0 just released](https://blog.joinmastodon.org/2026/12/mastodon-5.0/), and with it a bunch of built-in color options so I won't be updating this theme for it.
 
 ## Inspirations
 
